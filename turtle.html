@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Turtle Graphics - Python Hub</title>
+    <link rel="stylesheet" href="style.css"> </head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Vishesh07 <span>Python Hub</span></div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#">Tutorials</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="tutorials">
+        <h1 class="section-title">Turtle Graphics Projects</h1>
+        <p>Yahan mere banaye hue kuch cool Turtle designs hain!</p>
+
+        <div class="card-container">
+            <div class="card">
+                <div class="project-preview" style="background: #333; height: 150px; border-radius: 10px; margin-bottom: 15px; display: flex; align-items: center; justify-content: center;">
+                    <span style="color: #ffcc00; font-size: 40px;">🌀</span>
+                </div>
+                <h3>Rainbow Spiral</h3>
+                <p>Python Turtle ka use karke ek colorful spiral design.</p>
+                <code># Hint: use color() and forward()</code>
+            </div>
+
+            <div class="card">
+                <div class="project-preview" style="background: #333; height: 150px; border-radius: 10px; margin-bottom: 15px; display: flex; align-items: center; justify-content: center;">
+                    <span style="color: #ffcc00; font-size: 40px;">⏹️</span>
+                </div>
+                <h3>Square Pattern</h3>
+                <p>Squares ko rotate karke banaya gaya ek geometric pattern.</p>
+                <code># Hint: loops ka magic</code>
+            </div>
+        </div>
+
+        <a href="index.html" class="card-btn" style="margin-top: 40px;">Back to Home</a>
+    </main>
+
+    <footer>
+        <p>copy; 2026 Vishesh's Python Hub.</p>
+    </footer>
+   <script>
+function copyCode() {
+    const codeText = document.getElementById("python-code").innerText;
+    const btn = document.querySelector(".copy-btn"); // Button ko select kiya
+
+    navigator.clipboard.writeText(codeText).then(() => {
+        // Alert ki jagah button text change karein
+        btn.innerText = "Copied! ✅";
+        btn.style.backgroundColor = "#28a745"; // Green color
+        btn.style.color = "white";
+
+        // 2 second baad wapas pehle jaisa kar dein
+        setTimeout(() => {
+            btn.innerText = "Copy Code";
+            btn.style.backgroundColor = "#ffcc00"; // Wapas yellow
+            btn.style.color = "black";
+        }, 2000);
+    }).catch(err => {
+        console.error("Copy fail!", err);
+    });
+}
+</script>
+
+</script>
+</body>
+</html>
+<div class="card">
+    <h3>Rainbow Spiral Code</h3>
+    <div class="code-box">
+        <pre id="python-code">
+import turtle
+colors = ['red', 'purple', 'blue', 'green', 'orange', 'yellow']
+t = turtle.Pen()
+turtle.bgcolor('black')
+for x in range(360):
+    t.pencolor(colors[x%6])
+    t.width(x/100 + 1)
+    t.forward(x)
+    t.left(59)
+        </pre>
+        <button class="copy-btn" onclick="copyCode()">Copy Code</button>
+    </div>
+</div>

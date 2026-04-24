@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vishesh's Python Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">Vishesh07 <span>Python Hub</span></div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="turtle.html">Tutorials</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Python Graphics ki Duniya</h1>
+            <p>Main Turtle library ka use karke codes ko visuals mein badalna seekhein.</p>
+            <a href="turtle.html" class="card-btn">Explore Turtle Projects</a>
+        </section>
+
+        <section class="tutorials">
+            <div class="card-container">
+                <div class="card">
+                    <h3>Turtle Graphics</h3>
+                    <p>Cool shapes aur designs banaiye.</p>
+                    <a href="turtle.html" class="card-btn">View Projects</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Vishesh's Python Hub</p>
+    </footer>
+
+    <script>
+function copyCode() {
+    // Code text ko select karna
+    const codeText = document.getElementById("python-code").innerText;
+    
+    // Clipboard par copy karna
+    navigator.clipboard.writeText(codeText).then(() => {
+        alert("Code copy ho gaya! Ab aap ise Python mein paste kar sakte hain.");
+    }).catch(err => {
+        console.error("Oops, copy nahi ho paya", err);
+    });
+}
+</script>
+</body>
+</html>

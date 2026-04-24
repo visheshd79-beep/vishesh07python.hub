@@ -1,0 +1,227 @@
+body {
+    font-family:'Segoe UI', Tahoma,Geneva,
+Verdana,sans-serif;
+    margin: 0;
+    background-color: #0f172a; /*dark
+background */
+    color:white;
+}
+header {
+    padding: 20px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size:24px;
+    font-weight: bold;
+}
+
+.logo span {
+    color:#38bdf8;/*blue color */
+}
+
+ul {
+    list-style:none;
+    display:flrx;
+    gap: 20px;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+.hero {
+    text-align: flex;
+    justify-content: center;
+    gap: 20px;
+    padding:20px;
+}
+
+.card {
+    background:#1e293b;
+    padding:20px;
+    border-radius: 10px;
+    width:250px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none; /* Bullet points hatane ke liye */
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none; /* Underline hatane ke liye */
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #ffcc00; /* Mouse le jane par color change hoga */
+}
+
+.hero {
+    height: 60vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('python-bg.jpg'); /* Agar background image ho toh */
+    background-size: cover;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+.btn {
+    padding: 10px 25px;
+    background-color: #ffcc00;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+/* Tutorials Section Styling */
+.tutorials {
+    padding: 50px 10%;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 2rem;
+    margin-bottom: 30px;
+    color: #ffcc00; /* Yellow highlight */
+}
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* Responsive grid */
+    gap: 20px;
+}
+
+.card {
+    background-color: #1e1e1e; /* Dark theme card */
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #333;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px); /* Hover effect: thoda upar uthega */
+    box-shadow: 0 10px 20px rgba(255, 204, 0, 0.2);
+}
+
+.card h3 {
+    margin-bottom: 15px;
+    color: #fff;
+}
+
+.card p {
+    font-size: 0.9rem;
+    color: #ccc;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+.card-btn {
+    display: inline-block;
+    padding: 8px 18px;
+    background-color: transparent;
+    border: 2px solid #ffcc00;
+    color: #ffcc00;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.card-btn:hover {
+    background-color: #ffcc00;
+    color: #000;
+}
+footer {
+    background-color: #1e1e1e;
+    text-align: center;
+    padding: 30px;
+    margin-top: 50px;
+    border-top: 1px solid #333;
+}
+
+footer p {
+    font-size: 0.9rem;
+    color: #888;
+    margin-bottom: 15px;
+}
+
+.social-links a {
+    color: #ffcc00;
+    text-decoration: none;
+    margin: 0 10px;
+    font-size: 0.8rem;
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    text-decoration: underline;
+}
+
+
+code {
+    background-color: #000;
+    color: #00ff00; /* Matrix green color */
+    padding: 5px 10px;
+    border-radius: 5px;
+    display: block;
+    margin-top: 10px;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 0.8rem;
+}
+
+.code-box {
+    background-color: #000;
+    padding: 15px;
+    border-radius: 8px;
+    position: relative;
+    text-align: left;
+    margin-top: 15px;
+}
+
+pre {
+    color: #00ff00; /* Matrix Green */
+    font-family: 'Courier New', monospace;
+    font-size: 0.85rem;
+    overflow-x: auto; /* Code bada ho toh scroll bar aa jaye */
+    white-space: pre-wrap;
+}
+
+.copy-btn {
+    margin-top: 10px;
+    padding: 5px 10px;
+    background-color: #ffcc00;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+.copy-btn:active {
+    transform: scale(0.95);
+}
